@@ -1,0 +1,36 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="La1.es" tvg-logo="https://i.imgur.com/7vYp7vV.png" group-title="General",La 1
+https://rtvelivestream.akamaized.net/dn/live/mod/la1/master.m3u8
+
+#EXTINF:-1 tvg-id="La2.es" tvg-logo="https://i.imgur.com/mO7Yv8v.png" group-title="General",La 2
+https://rtvelivestream.akamaized.net/dn/live/mod/la2/master.m3u8
+
+#EXTINF:-1 tvg-id="Antena3.es" tvg-logo="https://i.imgur.com/yv6f8kG.png" group-title="General",Antena 3
+https://atresmedia-live.akamaized.net/live/antena3/master.m3u8
+
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-logo="https://i.imgur.com/S2z9T8f.png" group-title="General",Cuatro
+https://mediaset-live.akamaized.net/live/cuatro/master.m3u8
+
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-logo="https://i.imgur.com/kF7Z8fA.png" group-title="General",Telecinco
+https://mediaset-live.akamaized.net/live/telecinco/master.m3u8
+
+#EXTINF:-1 tvg-id="LaSexta.es" tvg-logo="https://i.imgur.com/8mR9o7G.png" group-title="General",La Sexta
+https://atresmedia-live.akamaized.net/live/lasexta/master.m3u8
+
+#EXTINF:-1 tvg-id="24Horas.es" tvg-logo="https://i.imgur.com/8Nf9N9Y.png" group-title="News",24 Horas
+https://rtvelivestream.akamaized.net/dn/live/mod/24h/master.m3u8
+
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-logo="https://i.imgur.com/5S6W5lM.png" group-title="Sport",Teledeporte
+https://rtvelivestream.akamaized.net/dn/live/mod/tdp/master.m3u8
+
+#EXTINF:-1 tvg-id="Trece.es" tvg-logo="https://i.imgur.com/5E6Qz9G.png" group-title="General",Trece
+https://13tv.streaming-claro.com/13tv/master.m3u8
+
+#EXTINF:-1 tvg-id="Clan.es" tvg-logo="https://i.imgur.com/7vYp7vV.png" group-title="Kids",Clan
+https://rtvelivestream.akamaized.net/dn/live/mod/clan/master.m3u8
+
+#EXTINF:-1 tvg-id="DKISS.es" tvg-logo="https://i.imgur.com/uR7vO9Z.png" group-title="General",DKISS
+https://discovery-dkiss.akamaized.net/live/dkiss/master.m3u8
+
+#EXTINF:-1 tvg-id="TEN.es" tvg-logo="https://i.imgur.com/mE9z9oG.png" group-title="General",TEN
+https://ten.streaming-claro.com/ten/master.m3u8
